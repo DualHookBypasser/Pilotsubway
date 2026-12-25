@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SubwayPilot</string>
+    <string name="accessibility_description">خدمة تجريبية لالتقاط صورة الشاشة وتحليلها محلياً عند طلب المستخدم.</string>
+</resources>
